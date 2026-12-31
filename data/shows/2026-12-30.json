@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-30",
+  "venue": "Madison Square Garden, New York, NY",
+  "venue_name": "Madison Square Garden",
+  "city": "New York",
+  "state": "NY",
+  "artist": "Phish",
+  "tour": "2026/2027 NYE Run",
+  "notes": "",
+  "permalink": "https://phish.net/setlists/phish-december-30-2026-madison-square-garden-new-york-ny-usa.html",
+  "songs": [
+    {
+      "set": "SET 1",
+      "song": "Stash",
+      "slug": "stash",
+      "gap": 6,
+      "jamchart": false,
+      "prev_date": "2026-10-03",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 465,
+      "recent_plays": 54,
+      "gap_median": 5.0,
+      "gap_mean": 5.851851851851852,
+      "gap_low": 2.241106967979221,
+      "gap_high": 9.61148682382345,
+      "gap_away": null,
+      "verdict": "expected"
+    }
+  ],
+  "count_since": "2026-12-31T01:01:57+00:00",
+  "encored": false,
+  "provisional": true
+}
