@@ -724,12 +724,12 @@
  "2026-10-09": "7b7475b819456bfb",
  "2026-10-11": "deb6af0290c5b727",
  "2026-10-12": "3cbf584ec62c6821",
- "due": "38b83dbb86dcc122",
+ "due": "b07e14e03e45cb6a",
  "faq": "39b989d619f3148a",
  "index": "7d5f9b04dd368ea0",
  "method": "0beff1872e166b2a",
  "not-a-show": "c06ba1111fb9e63c",
- "out-of-rotation": "4b284b7945bca430",
+ "out-of-rotation": "cf1aba91f81a48f2",
  "song-1999": "34dfc6a8caea0b5f",
  "song-20-20-vision": "875374f80237b9ab",
  "song-46-days": "72e39f44e1bb5a69",
@@ -1322,5 +1322,5 @@
  "song-ziggy-stardust": "5e0c4d1c946d1fcb",
  "songs": "ba5576d7fb17d7d5",
  "venues": "2410ef8fc828e27d",
- "years": "b00216897e67ea07"
+ "years": "1cca7a9a2ce0acd1"
 }
