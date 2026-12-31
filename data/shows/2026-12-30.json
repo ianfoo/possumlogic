@@ -218,9 +218,28 @@
       "gap_high": 9.074843194796658,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 2",
+      "song": "Pillow Jets",
+      "slug": "pillow-jets",
+      "gap": 7,
+      "jamchart": false,
+      "prev_date": "2026-10-02",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 19,
+      "recent_plays": 18,
+      "gap_median": 7,
+      "gap_mean": 7.9411764705882355,
+      "gap_low": 2.8579979160703273,
+      "gap_high": 13.520311886761057,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2026-12-31T03:30:52+00:00",
+  "count_since": "2026-12-31T03:46:17+00:00",
   "encored": false,
   "provisional": true
 }
