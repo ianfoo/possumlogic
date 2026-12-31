@@ -6,7 +6,7 @@
   "state": "NY",
   "artist": "Phish",
   "tour": "2026/2027 NYE Run",
-  "notes": "",
+  "notes": "This show featured the debut of Letting Go. Dinner and a Movie and Fuego were unfinished. Dinner and a Movie featured Trey on mini drum kit.",
   "permalink": "https://phish.net/setlists/phish-december-30-2026-madison-square-garden-new-york-ny-usa.html",
   "songs": [
     {
@@ -161,9 +161,28 @@
       "gap_high": 7.011183236746099,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 2",
+      "song": "Sigma Oasis",
+      "slug": "sigma-oasis",
+      "gap": 5,
+      "jamchart": false,
+      "prev_date": "2026-10-04",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 54,
+      "recent_plays": 53,
+      "gap_median": 4.0,
+      "gap_mean": 4.076923076923077,
+      "gap_low": 1.5457802012663078,
+      "gap_high": 6.895407805722835,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2026-12-31T02:24:10+00:00",
+  "count_since": "2026-12-31T03:05:10+00:00",
   "encored": false,
   "provisional": true
 }
