@@ -387,6 +387,6 @@
   {"date": "2026-07-22", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 5, "set": "2", "prev": "My Friend, My Friend", "in": "->", "next": "The Lizards", "nb": 1},
   {"date": "2026-09-06", "venue": "Dick's Sporting Goods Park", "city": "Commerce City", "state": "CO", "gap": 8, "set": "1", "prev": "Taste", "xnext": "My Friend, My Friend", "nb": 1},
   {"date": "2026-10-04", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 2, "set": "2", "next": "No Men In No Man's Land", "xprev": "The Squirming Coil", "nb": 1},
-  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 5, "set": "2", "prev": "What's the Use?", "in": ">", "xnext": "The Moma Dance"}
+  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 5, "set": "2", "prev": "What's the Use?", "in": ">", "xnext": "The Moma Dance", "nb": 1}
  ]
 }

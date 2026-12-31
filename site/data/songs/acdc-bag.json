@@ -375,6 +375,6 @@
   {"date": "2026-07-11", "venue": "Ruoff Music Center", "city": "Noblesville", "state": "IN", "gap": 9, "set": "1", "next": "Punch You in the Eye", "first": 1, "nb": 1},
   {"date": "2026-07-22", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 7, "set": "1", "jamchart": true, "jam": "Upbeat with a quick tempo, as one would expect from a \u201cBag\u201d jam. The jam takes a psychedelic turn: the tempo slows, Page begins creating cool soundscapes, Trey plays with effects and then it > into \u201cReba\u201d.", "out": ">", "prev": "Sparkle", "next": "Reba", "nb": 1},
   {"date": "2026-10-12", "venue": "Orion Amphitheater", "city": "Huntsville", "state": "AL", "gap": 16, "set": "1", "out": ">", "prev": "Weekapaug Groove", "next": "Wolfman's Brother", "nb": 1},
-  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 0, "set": "1", "prev": "Buried Alive", "in": ">", "next": "Dinner and a Movie"}
+  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 0, "set": "1", "prev": "Buried Alive", "in": ">", "next": "Dinner and a Movie", "nb": 1}
  ]
 }
