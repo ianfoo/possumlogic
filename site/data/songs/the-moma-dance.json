@@ -248,6 +248,6 @@
   {"date": "2026-07-19", "venue": "Merriweather Post Pavilion", "city": "Columbia", "state": "MD", "gap": 7, "set": "1", "out": ">", "prev": "Ass Handed", "next": "Fast Enough for You", "nb": 1},
   {"date": "2026-09-05", "venue": "Dick's Sporting Goods Park", "city": "Commerce City", "state": "CO", "gap": 9, "set": "1", "out": ">", "prev": "Sigma Oasis", "next": "Back on the Train", "nb": 1},
   {"date": "2026-10-04", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 3, "set": "1", "jamchart": true, "jam": "In its customary 2-hole spot, this is one big \u201cMoma\u201d. The longest version ever without a guest goes for a long walk; Page leads early on with sparkling piano play and the band takes off from there. Upbeat and fun most of the way, as one would expect from a big-time \u201cMoma\u201d, the jam eventually slows before Trey whips up a swinging reentry back into the song proper.", "prev": "David Bowie", "next": "Sigma Oasis", "nb": 1},
-  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 5, "set": "e", "xprev": "Split Open and Melt"}
+  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 5, "set": "e", "xprev": "Split Open and Melt", "next": "Prince Caspian"}
  ]
 }
