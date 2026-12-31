@@ -103,9 +103,29 @@
       "gap_high": 8.841731738566592,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 1",
+      "song": "Letting Go",
+      "slug": "letting-go",
+      "gap": null,
+      "jamchart": false,
+      "prev_date": null,
+      "prev_venue": "",
+      "prev_place": "",
+      "out": "",
+      "debut": true,
+      "plays": 1,
+      "recent_plays": 0,
+      "gap_median": null,
+      "gap_mean": null,
+      "gap_low": null,
+      "gap_high": null,
+      "gap_away": null,
+      "verdict": null
     }
   ],
-  "count_since": "2026-12-31T01:43:06+00:00",
+  "count_since": "2026-12-31T02:03:36+00:00",
   "encored": false,
   "provisional": true
 }
