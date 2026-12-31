@@ -6,6 +6,6 @@
 
  ],
  "performances": [
-  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": null, "set": "1", "prev": "Fuego", "in": ">", "next": "Divided Sky"}
+  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": null, "set": "1", "prev": "Fuego", "in": ">", "next": "Divided Sky", "nb": 1}
  ]
 }

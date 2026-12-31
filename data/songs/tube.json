@@ -237,6 +237,6 @@
   {"date": "2026-07-24", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 9, "set": "1", "times": 2, "out": "->", "prev": "Divided Sky", "next": "Big Ball Jam", "nb": 1},
   {"date": "2026-09-04", "venue": "Dick's Sporting Goods Park", "city": "Commerce City", "state": "CO", "gap": 5, "set": "1", "prev": "Plasma", "next": "Ya Mar", "nb": 1},
   {"date": "2026-10-07", "venue": "Allianz Amphitheater at Riverfront", "city": "Richmond", "state": "VA", "gap": 6, "set": "1", "jamchart": true, "jam": "Fans of the mini-kit will love this. Trey runs over to his new toy mid-jam and it becomes a barrel of fun and funk and a percussion section takeover. > \u201cTimber\u201d.", "note": "Trey on mini drum kit.", "out": ">", "prev": "Roggae", "next": "Timber (Jerry the Mule)", "nb": 1},
-  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 3, "set": "2", "prev": "Pillow Jets", "next": "What's the Use?"}
+  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 3, "set": "2", "prev": "Pillow Jets", "next": "What's the Use?", "nb": 1}
  ]
 }
