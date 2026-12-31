@@ -27,9 +27,28 @@
       "gap_high": 9.61148682382345,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 1",
+      "song": "Buried Alive",
+      "slug": "buried-alive",
+      "gap": 4,
+      "jamchart": false,
+      "prev_date": "2026-10-06",
+      "prev_venue": "Allianz Amphitheater at Riverfront",
+      "prev_place": "Richmond, VA",
+      "out": "",
+      "plays": 176,
+      "recent_plays": 25,
+      "gap_median": 13,
+      "gap_mean": 14.84,
+      "gap_low": 5.6262593361203646,
+      "gap_high": 24.62138489567779,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2026-12-31T01:01:57+00:00",
+  "count_since": "2026-12-31T01:17:22+00:00",
   "encored": false,
   "provisional": true
 }
