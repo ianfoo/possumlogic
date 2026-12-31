@@ -180,9 +180,28 @@
       "gap_high": 6.895407805722835,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 2",
+      "song": "Simple",
+      "slug": "simple",
+      "gap": 5,
+      "jamchart": false,
+      "prev_date": "2026-10-04",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 214,
+      "recent_plays": 52,
+      "gap_median": 6.0,
+      "gap_mean": 6.134615384615385,
+      "gap_low": 1.8432369219849094,
+      "gap_high": 11.184053710517816,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2026-12-31T03:05:10+00:00",
+  "count_since": "2026-12-31T03:15:28+00:00",
   "encored": false,
   "provisional": true
 }
