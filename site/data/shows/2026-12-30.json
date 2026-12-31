@@ -46,9 +46,28 @@
       "gap_high": 24.62138489567779,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 1",
+      "song": "AC/DC Bag",
+      "slug": "acdc-bag",
+      "gap": 0,
+      "jamchart": false,
+      "prev_date": "2026-10-12",
+      "prev_venue": "Orion Amphitheater",
+      "prev_place": "Huntsville, AL",
+      "out": "",
+      "plays": 346,
+      "recent_plays": 38,
+      "gap_median": 8.0,
+      "gap_mean": 8.921052631578947,
+      "gap_low": 3.483103107005073,
+      "gap_high": 14.858680916721324,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2026-12-31T01:17:22+00:00",
+  "count_since": "2026-12-31T01:22:32+00:00",
   "encored": false,
   "provisional": true
 }
