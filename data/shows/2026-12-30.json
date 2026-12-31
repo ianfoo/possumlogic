@@ -275,9 +275,28 @@
       "gap_high": 12.263912752640714,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 2",
+      "song": "Split Open and Melt",
+      "slug": "split-open-and-melt",
+      "gap": 5,
+      "jamchart": false,
+      "prev_date": "2026-10-04",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 358,
+      "recent_plays": 46,
+      "gap_median": 7.0,
+      "gap_mean": 7.043478260869565,
+      "gap_low": 3.096249336037391,
+      "gap_high": 11.379791410113855,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2026-12-31T04:11:57+00:00",
+  "count_since": "2026-12-31T04:22:14+00:00",
   "encored": false,
   "provisional": true
 }
