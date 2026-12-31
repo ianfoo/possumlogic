@@ -237,9 +237,28 @@
       "gap_high": 13.520311886761057,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 2",
+      "song": "Tube",
+      "slug": "tube",
+      "gap": 3,
+      "jamchart": false,
+      "prev_date": "2026-10-07",
+      "prev_venue": "Allianz Amphitheater at Riverfront",
+      "prev_place": "Richmond, VA",
+      "out": "",
+      "plays": 208,
+      "recent_plays": 68,
+      "gap_median": 5.0,
+      "gap_mean": 4.5,
+      "gap_low": 1.707070954300598,
+      "gap_high": 7.58522805618343,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2026-12-31T03:46:17+00:00",
+  "count_since": "2026-12-31T04:06:47+00:00",
   "encored": false,
   "provisional": true
 }
