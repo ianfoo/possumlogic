@@ -199,9 +199,28 @@
       "gap_high": 11.184053710517816,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 2",
+      "song": "Ruby Waves",
+      "slug": "ruby-waves",
+      "gap": 3,
+      "jamchart": false,
+      "prev_date": "2026-10-07",
+      "prev_venue": "Allianz Amphitheater at Riverfront",
+      "prev_place": "Richmond, VA",
+      "out": "",
+      "plays": 47,
+      "recent_plays": 46,
+      "gap_median": 5,
+      "gap_mean": 5.555555555555555,
+      "gap_low": 2.2092253832262942,
+      "gap_high": 9.074843194796658,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2026-12-31T03:15:28+00:00",
+  "count_since": "2026-12-31T03:30:52+00:00",
   "encored": false,
   "provisional": true
 }
