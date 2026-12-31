@@ -256,9 +256,28 @@
       "gap_high": 7.58522805618343,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 2",
+      "song": "What's the Use?",
+      "slug": "whats-the-use",
+      "gap": 1,
+      "jamchart": false,
+      "prev_date": "2026-10-11",
+      "prev_venue": "Orion Amphitheater",
+      "prev_place": "Huntsville, AL",
+      "out": "",
+      "plays": 76,
+      "recent_plays": 43,
+      "gap_median": 7,
+      "gap_mean": 7.6976744186046515,
+      "gap_low": 3.4240934374043546,
+      "gap_high": 12.263912752640714,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2026-12-31T04:06:47+00:00",
+  "count_since": "2026-12-31T04:11:57+00:00",
   "encored": false,
   "provisional": true
 }
