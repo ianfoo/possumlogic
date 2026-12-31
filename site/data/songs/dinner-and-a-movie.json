@@ -181,6 +181,6 @@
   {"date": "2023-02-24", "venue": "Moon Palace", "city": "Cancun", "state": "Quintana Roo", "gap": 176, "set": "1", "next": "Loving Cup", "first": 1, "nb": 1},
   {"date": "2024-08-10", "venue": "Bethel Woods Center for the Arts", "city": "Bethel", "state": "NY", "gap": 71, "set": "1", "prev": "Hey Stranger", "next": "Halley's Comet", "nb": 1},
   {"date": "2026-07-15", "venue": "Enmarket Arena", "city": "Savannah", "state": "GA", "gap": 82, "set": "1", "next": "Vultures", "first": 1, "nb": 1},
-  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 22, "set": "1", "prev": "AC/DC Bag", "in": ">"}
+  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 22, "set": "1", "prev": "AC/DC Bag", "in": ">", "next": "Fuego"}
  ]
 }

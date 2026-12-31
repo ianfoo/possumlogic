@@ -84,9 +84,28 @@
       "gap_high": null,
       "gap_away": null,
       "verdict": null
+    },
+    {
+      "set": "SET 1",
+      "song": "Fuego",
+      "slug": "fuego",
+      "gap": 1,
+      "jamchart": false,
+      "prev_date": "2026-10-11",
+      "prev_venue": "Orion Amphitheater",
+      "prev_place": "Huntsville, AL",
+      "out": "",
+      "plays": 106,
+      "recent_plays": 61,
+      "gap_median": 5,
+      "gap_mean": 5.131147540983607,
+      "gap_low": 1.7976659799700054,
+      "gap_high": 8.841731738566592,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2026-12-31T01:32:49+00:00",
+  "count_since": "2026-12-31T01:43:06+00:00",
   "encored": false,
   "provisional": true
 }
