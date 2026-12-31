@@ -294,9 +294,28 @@
       "gap_high": 11.379791410113855,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "ENCORE",
+      "song": "The Moma Dance",
+      "slug": "the-moma-dance",
+      "gap": 5,
+      "jamchart": false,
+      "prev_date": "2026-10-04",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 218,
+      "recent_plays": 72,
+      "gap_median": 4.0,
+      "gap_mean": 4.222222222222222,
+      "gap_low": 1.6120696899222402,
+      "gap_high": 7.126483829186752,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2026-12-31T04:22:14+00:00",
-  "encored": false,
+  "count_since": "2026-12-31T04:43:20+00:00",
+  "encored": true,
   "provisional": true
 }
