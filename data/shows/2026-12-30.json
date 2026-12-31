@@ -142,9 +142,28 @@
       "gap_high": 13.063043871430036,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 1",
+      "song": "Wolfman's Brother",
+      "slug": "wolfmans-brother",
+      "gap": 0,
+      "jamchart": false,
+      "prev_date": "2026-10-12",
+      "prev_venue": "Orion Amphitheater",
+      "prev_place": "Huntsville, AL",
+      "out": "",
+      "plays": 257,
+      "recent_plays": 70,
+      "gap_median": 4.0,
+      "gap_mean": 4.371428571428571,
+      "gap_low": 1.9197631939763884,
+      "gap_high": 7.011183236746099,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2026-12-31T02:08:47+00:00",
+  "count_since": "2026-12-31T02:24:10+00:00",
   "encored": false,
   "provisional": true
 }
