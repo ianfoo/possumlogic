@@ -65,9 +65,28 @@
       "gap_high": 14.858680916721324,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 1",
+      "song": "Dinner and a Movie",
+      "slug": "dinner-and-a-movie",
+      "gap": 22,
+      "jamchart": false,
+      "prev_date": "2026-07-15",
+      "prev_venue": "Enmarket Arena",
+      "prev_place": "Savannah, GA",
+      "out": "",
+      "plays": 152,
+      "recent_plays": 4,
+      "gap_median": null,
+      "gap_mean": null,
+      "gap_low": null,
+      "gap_high": null,
+      "gap_away": null,
+      "verdict": null
     }
   ],
-  "count_since": "2026-12-31T01:22:32+00:00",
+  "count_since": "2026-12-31T01:32:49+00:00",
   "encored": false,
   "provisional": true
 }
