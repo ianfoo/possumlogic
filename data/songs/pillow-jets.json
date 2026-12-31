@@ -40,6 +40,6 @@
   {"date": "2026-05-01", "venue": "Sphere", "city": "Las Vegas", "state": "NV", "gap": 21, "set": "2", "prev": "Crosseyed and Painless", "in": ">", "next": "Shade", "nb": 1},
   {"date": "2026-07-12", "venue": "Ruoff Music Center", "city": "Noblesville", "state": "IN", "gap": 5, "set": "2", "out": ">", "prev": "Simple", "next": "Light", "nb": 1},
   {"date": "2026-10-02", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 16, "set": "1", "jamchart": true, "jam": "An eddy of psychedelia that continues spiraling further and further downward; the band is completely attuned to one another as the sounds and noises become stranger. From the craziness, Trey begins playing a familiar riff which leads to a fascinating -> \u201cIt\u2019s Ice\u201d.", "out": "->", "prev": "Slave to the Traffic Light", "next": "It's Ice", "nb": 1},
-  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 7, "set": "2", "prev": "Ruby Waves"}
+  {"date": "2026-12-30", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 7, "set": "2", "prev": "Ruby Waves", "next": "Tube"}
  ]
 }
