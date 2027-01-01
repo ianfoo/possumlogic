@@ -221,6 +221,6 @@
   {"date": "2026-08-01", "venue": "Fenway Park", "city": "Boston", "state": "MA", "gap": 5, "set": "1", "note": "No \"Myfe\" ending.", "out": "->", "next": "Tweezer", "first": 1, "nb": 1},
   {"date": "2026-09-06", "venue": "Dick's Sporting Goods Park", "city": "Commerce City", "state": "CO", "gap": 2, "set": "2", "jamchart": true, "jam": "The outro naturally extends into a heavy, guitar-driven rock-out until it melts into > \"Fuego\".", "note": "No \"Myfe\" ending.", "out": ">", "next": "Fuego", "xprev": "Split Open and Melt", "nb": 1},
   {"date": "2026-10-12", "venue": "Orion Amphitheater", "city": "Huntsville", "state": "AL", "gap": 7, "set": "1", "jamchart": true, "jam": "Power rock becomes more and more off-kilter and textured with synths and effects until a somewhat mournful and beautiful theme emerges around 13:00, after which the flip is switched for a celebratory finale.", "note": "No \"Myfe\" ending.", "prev": "Birds of a Feather", "xnext": "No Men In No Man's Land", "nb": 1},
-  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 1, "set": "1", "prev": "NICU", "in": ">"}
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 1, "set": "1", "prev": "NICU", "in": ">", "next": "Evolve"}
  ]
 }
