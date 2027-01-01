@@ -179,9 +179,28 @@
       "gap_high": 5.564134069144531,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 2",
+      "song": "No Men In No Man's Land",
+      "slug": "no-men-in-no-mans-land",
+      "gap": 1,
+      "jamchart": false,
+      "prev_date": "2026-10-12",
+      "prev_venue": "Orion Amphitheater",
+      "prev_place": "Huntsville, AL",
+      "out": "",
+      "plays": 94,
+      "recent_plays": 73,
+      "gap_median": 4,
+      "gap_mean": 4.205479452054795,
+      "gap_low": 1.4272926472128211,
+      "gap_high": 7.2174307747741775,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2027-01-01T02:50:16+00:00",
+  "count_since": "2027-01-01T03:10:47+00:00",
   "encored": false,
   "provisional": true
 }
