@@ -236,9 +236,28 @@
       "gap_high": 14.34640607059571,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 2",
+      "song": "Golden Age",
+      "slug": "golden-age",
+      "gap": 4,
+      "jamchart": false,
+      "prev_date": "2026-10-07",
+      "prev_venue": "Allianz Amphitheater at Riverfront",
+      "prev_place": "Richmond, VA",
+      "out": "",
+      "plays": 93,
+      "recent_plays": 50,
+      "gap_median": 6.0,
+      "gap_mean": 6.46,
+      "gap_low": 2.6204428157218134,
+      "gap_high": 10.704710576389582,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-01T03:36:30+00:00",
+  "count_since": "2027-01-01T03:46:48+00:00",
   "encored": false,
   "provisional": true
 }
