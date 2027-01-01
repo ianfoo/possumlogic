@@ -174,7 +174,7 @@
   {"date": "2022-08-13", "venue": "Alpine Valley Music Theatre", "city": "East Troy", "state": "WI", "gap": 4, "set": "1", "prev": "Leaves", "in": "->", "next": "Taste", "nb": 1},
   {"date": "2022-09-01", "venue": "Dick's Sporting Goods Park", "city": "Commerce City", "state": "CO", "gap": 1, "set": "1", "out": ">", "prev": "Axilla (Part II)", "in": ">", "next": "Theme from the Bottom", "nb": 1},
   {"date": "2022-12-29", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 4, "set": "2", "out": ">", "prev": "Lonely Trip", "next": "Character Zero", "nb": 1},
-  {"date": "2023-02-23", "venue": "Moon Palace", "city": "Cancun", "state": "Quintana Roo", "gap": 2, "set": "1", "jamchart": true, "jam": "Trey focuses on rhytmic riffs at the outset and then picks up the pace of his leads, but instead of building to a full crescendo, the jam relaxes into a warm current that recedes into -> \"MFMF\".", "out": "->", "prev": "The Moma Dance", "next": "My Friend, My Friend", "nb": 1},
+  {"date": "2023-02-23", "venue": "Moon Palace", "city": "Cancun", "state": "Quintana Roo", "gap": 2, "set": "1", "jamchart": true, "jam": "Trey focuses on rhythmic riffs at the outset and then picks up the pace of his leads, but instead of building to a full crescendo, the jam relaxes into a warm current that recedes into -> \"MFMF\".", "out": "->", "prev": "The Moma Dance", "next": "My Friend, My Friend", "nb": 1},
   {"date": "2023-04-14", "venue": "Climate Pledge Arena", "city": "Seattle", "state": "WA", "gap": 3, "set": "2", "prev": "Bug", "in": ">", "xnext": "Fluffhead", "nb": 1},
   {"date": "2023-04-22", "venue": "Hollywood Bowl", "city": "Hollywood", "state": "CA", "gap": 5, "set": "2", "prev": "Sneakin' Sally Thru the Alley", "in": ">", "next": "A Life Beyond The Dream", "nb": 1},
   {"date": "2023-07-11", "venue": "Orion Amphitheater", "city": "Huntsville", "state": "AL", "gap": 1, "set": "1", "prev": "46 Days", "next": "555", "nb": 1},
@@ -206,6 +206,7 @@
   {"date": "2026-07-19", "venue": "Merriweather Post Pavilion", "city": "Columbia", "state": "MD", "gap": 8, "set": "1", "prev": "Undermind", "in": ">", "next": "Ass Handed", "nb": 1},
   {"date": "2026-07-31", "venue": "Fenway Park", "city": "Boston", "state": "MA", "gap": 6, "set": "1", "prev": "Everything's Right", "in": "->", "next": "Free", "nb": 1},
   {"date": "2026-09-05", "venue": "Dick's Sporting Goods Park", "city": "Commerce City", "state": "CO", "gap": 2, "set": "1", "prev": "The Moma Dance", "in": ">", "next": "Free", "nb": 1},
-  {"date": "2026-10-03", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 2, "set": "1", "nb": 1, "prev": "Everything's Right", "next": "Stash"}
+  {"date": "2026-10-03", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 2, "set": "1", "prev": "Everything's Right", "next": "Stash", "nb": 1},
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 7, "set": "1", "prev": "Punch You in the Eye", "in": ">"}
  ]
 }
