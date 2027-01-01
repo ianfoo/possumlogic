@@ -294,11 +294,12 @@
   {"date": "2026-01-28", "venue": "Moon Palace", "city": "Cancun", "state": "Quintana Roo", "gap": 2, "set": "2", "prev": "Backwards Down the Number Line", "in": ">", "xnext": "Dog Faced Boy", "nb": 1},
   {"date": "2026-05-02", "venue": "Sphere", "city": "Las Vegas", "state": "NV", "gap": 11, "set": "2", "prev": "A Life Beyond The Dream", "xnext": "Wading in the Velvet Sea", "nb": 1},
   {"date": "2026-07-07", "venue": "Kohl Center", "city": "Madison", "state": "WI", "gap": 0, "set": "1", "prev": "A Wave of Hope", "in": ">", "xnext": "Run Like an Antelope", "nb": 1},
-  {"date": "2026-07-17", "venue": "Coastal Credit Union Music Park at Walnut Creek", "city": "Raleigh", "state": "NC", "gap": 6, "set": "1", "prev": "Buried Alive", "in": ">", "next": "Llama", "nb": 1},
+  {"date": "2026-07-17", "venue": "Coastal Credit Union Music Park at Walnut Creek", "city": "Raleigh", "state": "NC", "gap": 6, "set": "1", "jamchart": true, "jam": "> from \u201cBuried Alive\u201d. \u201cZero\u201d is played outside of the set-closing or Encore role for the first time in almost two years and the band takes it deep in its unusual set placement. Unlike what you might expect from a jammed out \u201cZero\u201d, the jam isn\u2019t a raucous rocker to start. The band is clearly comfortable exploring the space they\u2019re in. On a dime, Trey goes from the trance of a jam to the chanting which ends the song.", "prev": "Buried Alive", "in": ">", "next": "Llama", "nb": 1},
   {"date": "2026-07-29", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 7, "set": "2", "prev": "Crosseyed and Painless", "in": ">", "xnext": "A Day in the Life", "nb": 1},
   {"date": "2026-08-01", "venue": "Fenway Park", "city": "Boston", "state": "MA", "gap": 1, "set": "e", "out": ">", "prev": "Wading in the Velvet Sea", "next": "Tweezer Reprise", "nb": 1},
   {"date": "2026-09-04", "venue": "Dick's Sporting Goods Park", "city": "Commerce City", "state": "CO", "gap": 0, "set": "2", "prev": "Run Like an Antelope", "in": ">", "xnext": "Wading in the Velvet Sea", "nb": 1},
   {"date": "2026-10-03", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 3, "set": "e", "out": ">", "next": "Sleeping Monkey", "xprev": "Harry Hood", "nb": 1},
-  {"date": "2026-10-12", "venue": "Orion Amphitheater", "city": "Huntsville", "state": "AL", "gap": 5, "set": "2", "nb": 1, "prev": "The Wedge", "xnext": "Wading in the Velvet Sea"}
+  {"date": "2026-10-12", "venue": "Orion Amphitheater", "city": "Huntsville", "state": "AL", "gap": 5, "set": "2", "prev": "The Wedge", "xnext": "Wading in the Velvet Sea", "nb": 1},
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 1, "set": "3", "prev": "Waste"}
  ]
 }
