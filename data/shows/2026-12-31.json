@@ -122,9 +122,28 @@
       "gap_high": 11.399970161915155,
       "gap_away": null,
       "verdict": "overdue"
+    },
+    {
+      "set": "SET 1",
+      "song": "Monsters",
+      "slug": "monsters",
+      "gap": 7,
+      "jamchart": false,
+      "prev_date": "2026-10-03",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 18,
+      "recent_plays": 17,
+      "gap_median": 7.0,
+      "gap_mean": 8.5,
+      "gap_low": 3.5771874048987264,
+      "gap_high": 13.93612448181564,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-01T02:03:58+00:00",
+  "count_since": "2027-01-01T02:09:09+00:00",
   "encored": false,
   "provisional": true
 }
