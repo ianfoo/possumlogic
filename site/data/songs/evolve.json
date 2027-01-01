@@ -63,6 +63,6 @@
   {"date": "2026-01-30", "venue": "Moon Palace", "city": "Cancun", "state": "Quintana Roo", "gap": 4, "set": "1", "prev": "Bouncing Around the Room", "next": "Wolfman's Brother", "nb": 1},
   {"date": "2026-04-16", "venue": "Sphere", "city": "Las Vegas", "state": "NV", "gap": 1, "set": "1", "next": "Wolfman's Brother", "first": 1, "nb": 1},
   {"date": "2026-07-12", "venue": "Ruoff Music Center", "city": "Noblesville", "state": "IN", "gap": 12, "set": "1", "jamchart": true, "jam": "Blowing past the finish line of the song proper, \u201cEvolve\u201d delivers another surprise improv venture in a Summer full of \u2018em. This short excursion mostly hangs in low-key majestic territory before pleasantly winding down for a > \u201cRift\u201d.", "out": "->", "prev": "46 Days", "next": "Rift", "nb": 1},
-  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 25, "set": "1", "prev": "My Friend, My Friend", "in": ">", "next": "Monsters"}
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 25, "set": "1", "prev": "My Friend, My Friend", "in": ">", "next": "Monsters", "nb": 1}
  ]
 }
