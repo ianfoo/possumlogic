@@ -198,9 +198,28 @@
       "gap_high": 7.2174307747741775,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 2",
+      "song": "Dirt",
+      "slug": "dirt",
+      "gap": 3,
+      "jamchart": false,
+      "prev_date": "2026-10-09",
+      "prev_venue": "VyStar Veterans Memorial Arena",
+      "prev_place": "Jacksonville, FL",
+      "out": "",
+      "plays": 82,
+      "recent_plays": 16,
+      "gap_median": 18.0,
+      "gap_mean": 22.75,
+      "gap_low": 7.7562978894981836,
+      "gap_high": 39.144010901663805,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2027-01-01T03:10:47+00:00",
+  "count_since": "2027-01-01T03:31:20+00:00",
   "encored": false,
   "provisional": true
 }
