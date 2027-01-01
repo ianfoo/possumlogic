@@ -144,6 +144,6 @@
   {"date": "2026-07-29", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 13, "set": "2", "jamchart": true, "jam": "Following a massive version of \u201cYou Enjoy Myself\u201d, Trey catches the spirit and takes \u201cWaste\u2019s\u201d solo section way past the standard into a jubilant and ebullient delight of blissful guitar-ing before winding down > \u201cI Didn\u2019t Know\u201d.", "prev": "You Enjoy Myself", "in": ">", "next": "I Didn't Know", "nb": 1},
   {"date": "2026-09-06", "venue": "Dick's Sporting Goods Park", "city": "Commerce City", "state": "CO", "gap": 4, "set": "e", "next": "First Tube", "xprev": "Everything's Right", "nb": 1},
   {"date": "2026-10-03", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 1, "set": "2", "out": ">", "prev": "Mike's Song", "in": ">", "next": "Weekapaug Groove", "nb": 1},
-  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 7, "set": "3", "prev": "Blaze On"}
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 7, "set": "3", "prev": "Blaze On", "next": "Character Zero"}
  ]
 }
