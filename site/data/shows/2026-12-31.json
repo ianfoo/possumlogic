@@ -426,9 +426,28 @@
       "gap_high": 7.802997918791171,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "ENCORE",
+      "song": "Golgi Apparatus",
+      "slug": "golgi-apparatus",
+      "gap": 17,
+      "jamchart": false,
+      "prev_date": "2026-07-24",
+      "prev_venue": "Madison Square Garden",
+      "prev_place": "New York, NY",
+      "out": "",
+      "plays": 487,
+      "recent_plays": 32,
+      "gap_median": 9.5,
+      "gap_mean": 10.34375,
+      "gap_low": 4.2362119552930695,
+      "gap_high": 16.89137891431135,
+      "gap_away": null,
+      "verdict": "overdue"
     }
   ],
-  "count_since": "2027-01-01T06:01:39+00:00",
+  "count_since": "2027-01-01T06:06:50+00:00",
   "encored": true,
   "provisional": true
 }
