@@ -123,6 +123,6 @@
   {"date": "2026-09-04", "venue": "Dick's Sporting Goods Park", "city": "Commerce City", "state": "CO", "gap": 0, "set": "1", "next": "Oblivion", "first": 1, "nb": 1},
   {"date": "2026-10-04", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 4, "set": "2", "jamchart": true, "jam": "A happy dance party isn\u2019t often enough to get featured in the jam charts, but this version of NMINML is supple enough to get the nod. After a few minutes of post-song soloing, the band changes key, fronted by Page\u2019s uplifting keyboard musings and anchored by Fishman staying firmly in the No Men beat. About halfway through, Trey becomes a consummate country gentleman, crafting a gorgeous solo replete with twangy bends and cheeky southern chromaticism. For the last segment, Page switches back to piano, leading to one last glorious rave up.", "prev": "Split Open and Melt", "next": "Simple", "nb": 1},
   {"date": "2026-10-12", "venue": "Orion Amphitheater", "city": "Huntsville", "state": "AL", "gap": 4, "set": "2", "out": ">", "next": "Prince Caspian", "xprev": "My Friend, My Friend", "nb": 1},
-  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 1, "set": "2", "prev": "Chalk Dust Torture", "in": ">", "next": "Dirt", "nb": 1}
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 1, "set": "2", "nb": 1, "prev": "Chalk Dust Torture", "in": ">", "next": "Dirt"}
  ]
 }

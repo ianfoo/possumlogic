@@ -77,6 +77,6 @@
   {"date": "2026-04-25", "venue": "Sphere", "city": "Las Vegas", "state": "NV", "gap": 8, "set": "2", "out": ">", "prev": "Chalk Dust Torture", "next": "Waves", "nb": 1},
   {"date": "2026-07-17", "venue": "Coastal Credit Union Music Park at Walnut Creek", "city": "Raleigh", "state": "NC", "gap": 10, "set": "1", "out": ">", "prev": "Llama", "next": "Sample in a Jar", "nb": 1},
   {"date": "2026-10-02", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 13, "set": "2", "out": ">", "prev": "Tweezer", "in": ">", "next": "Death Don't Hurt Very Long", "nb": 1},
-  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 8, "set": "2", "prev": "Dirt", "next": "Golden Age", "nb": 1}
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 8, "set": "2", "nb": 1, "prev": "Dirt", "next": "Golden Age"}
  ]
 }

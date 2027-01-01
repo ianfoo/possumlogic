@@ -132,6 +132,6 @@
   {"date": "2026-09-06", "venue": "Dick's Sporting Goods Park", "city": "Commerce City", "state": "CO", "gap": 9, "set": "1", "jamchart": true, "jam": "Generally upbeat jamming gets an injection of energy with a move to minor around 10:00 and carries that momentum as it reverts to a major conclusion. > \"BDTNL\".", "out": ">", "prev": "Roggae", "next": "Backwards Down the Number Line", "nb": 1},
   {"date": "2026-10-04", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 2, "set": "1", "prev": "Sigma Oasis", "next": "Halley's Comet", "nb": 1},
   {"date": "2026-10-12", "venue": "Orion Amphitheater", "city": "Huntsville", "state": "AL", "gap": 4, "set": "2", "jamchart": true, "jam": "-> from a fun \u201cPrince Caspian\u201d. It had been since the first set since Trey had played his mini-kit, so he rushes over to it, which, as usual, allows for Mike and Page to shine. Trey makes his way back to his guitar to play some rhythm as the rest of the band pushes the jam forward. The return to the song isn\u2019t as jarring as others.", "note": "Trey on mini drum kit.", "prev": "Prince Caspian", "in": "->", "next": "Down with Disease", "nb": 1},
-  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 1, "set": "3", "prev": "You Enjoy Myself", "in": "->", "next": "Waste", "nb": 1}
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 1, "set": "3", "nb": 1, "prev": "You Enjoy Myself", "in": "->", "next": "Waste"}
  ]
 }
