@@ -84,9 +84,28 @@
       "gap_high": 18.012634113437063,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 1",
+      "song": "My Friend, My Friend",
+      "slug": "my-friend-my-friend",
+      "gap": 1,
+      "jamchart": false,
+      "prev_date": "2026-10-12",
+      "prev_venue": "Orion Amphitheater",
+      "prev_place": "Huntsville, AL",
+      "out": "",
+      "plays": 191,
+      "recent_plays": 46,
+      "gap_median": 6.5,
+      "gap_mean": 7.130434782608695,
+      "gap_low": 2.996331358562061,
+      "gap_high": 11.38215739505452,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2027-01-01T01:43:22+00:00",
+  "count_since": "2027-01-01T01:48:33+00:00",
   "encored": false,
   "provisional": true
 }
