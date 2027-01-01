@@ -350,9 +350,28 @@
       "gap_high": 5.854885382598937,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 3",
+      "song": "Waste",
+      "slug": "waste",
+      "gap": 7,
+      "jamchart": false,
+      "prev_date": "2026-10-03",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 114,
+      "recent_plays": 37,
+      "gap_median": 7,
+      "gap_mean": 9.702702702702704,
+      "gap_low": 2.6338112900654886,
+      "gap_high": 16.76851458913349,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-01T05:30:42+00:00",
+  "count_since": "2027-01-01T05:46:08+00:00",
   "encored": false,
   "provisional": true
 }
