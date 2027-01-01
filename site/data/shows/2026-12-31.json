@@ -6,7 +6,7 @@
   "state": "NY",
   "artist": "Phish",
   "tour": "2026/2027 NYE Run",
-  "notes": "My Friend, My Friend featured Trey on mini drum kit and did not contain the \"Myfe\" ending. Trey teased Under Pressure in No Men In No Man's Land. To begin Set 3, the band played a small circular stage in the floor under its own lights with the band positioned equidistant around its edge facing into the crowd away from each other. During Drift While You're Sleeping dancers joined the band. The dancers encircled a slowly rising tree of light that emerged from the center of stage. Roots unfurled from the tree into the crowd near the stage. The tree grows to join the lighting rig above the stage to create a crown of light. Confetti fell from above the tree during Auld Lang Syne. The band then left the stage to move through the crowd, with Fish carrying a marching band snare and cymbal, Trey and Mike their guitars, and Page a keytar. as they continue Auld Lang Syne and return to the primary stage to conclude the song while the tree continues to glow in the crowd. You Enjoy Myself featured four acrobats, two with prop guitars and one in a muumuu, on a large trampoline the width of the front of the stage. A narrow platform rises between two trampolines behind the stage where the acrobats dance during the vocal jam. Eventually Trey and Mike begin jumping on their trampolines while the two acrobats with guitars jump in front of them and the other two are on trampolines behind the stage. During You Enjoy Myself, the band quoted the refrain \"I awoke\" from Bouncing Around the Room.",
+  "notes": "My Friend, My Friend featured Trey on mini drum kit and did not contain the \"Myfe\" ending. Trey teased Under Pressure in No Men In No Man's Land. To begin Set 3, the band played a small circular stage in the floor under its own lights with the band positioned equidistant around its edge facing into the crowd away from each other. During Drift While You're Sleeping dancers joined the band. The dancers encircled a slowly rising tree of light that emerged from the center of stage. Roots unfurled from the tree into the crowd near the stage. The tree grows to join the lighting rig above the stage to create a crown of light. Confetti fell from above the tree during Auld Lang Syne. The band then left the stage to move through the crowd, with Fish carrying a marching band snare and cymbal, Trey and Mike their guitars, and Page a keytar. as they continue Auld Lang Syne and return to the primary stage to conclude the song while the tree continues to glow in the crowd. You Enjoy Myself featured four acrobats, two with prop guitars and one in a muumuu, on a large trampoline the width of the front of the stage. A narrow platform rose between two trampolines behind the stage where the acrobats danced during the vocal jam. Eventually Trey and Mike began jumping on their trampolines while the two acrobats with guitars jumped in front of them and the other two were on trampolines behind the stage. During You Enjoy Myself, the band quoted the refrain \"I awoke\" from Bouncing Around the Room.",
   "permalink": "https://phish.net/setlists/phish-december-31-2026-madison-square-garden-new-york-ny-usa.html",
   "songs": [
     {
@@ -331,9 +331,28 @@
       "gap_high": 10.700170020008766,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 3",
+      "song": "Blaze On",
+      "slug": "blaze-on",
+      "gap": 1,
+      "jamchart": false,
+      "prev_date": "2026-10-12",
+      "prev_venue": "Orion Amphitheater",
+      "prev_place": "Huntsville, AL",
+      "out": "",
+      "plays": 103,
+      "recent_plays": 79,
+      "gap_median": 4,
+      "gap_mean": 3.7341772151898733,
+      "gap_low": 1.7308349330319914,
+      "gap_high": 5.854885382598937,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2027-01-01T05:04:55+00:00",
+  "count_since": "2027-01-01T05:30:42+00:00",
   "encored": false,
   "provisional": true
 }
