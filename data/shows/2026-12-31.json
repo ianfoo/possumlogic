@@ -160,9 +160,28 @@
       "gap_high": 7.145488059425373,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 2",
+      "song": "Chalk Dust Torture",
+      "slug": "chalk-dust-torture",
+      "gap": 3,
+      "jamchart": false,
+      "prev_date": "2026-10-09",
+      "prev_venue": "VyStar Veterans Memorial Arena",
+      "prev_place": "Jacksonville, FL",
+      "out": "",
+      "plays": 532,
+      "recent_plays": 80,
+      "gap_median": 3.0,
+      "gap_mean": 3.675,
+      "gap_low": 1.836218006709581,
+      "gap_high": 5.564134069144531,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-01T02:14:19+00:00",
+  "count_since": "2027-01-01T02:50:16+00:00",
   "encored": false,
   "provisional": true
 }
