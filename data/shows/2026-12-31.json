@@ -445,9 +445,28 @@
       "gap_high": 16.89137891431135,
       "gap_away": null,
       "verdict": "overdue"
+    },
+    {
+      "set": "ENCORE",
+      "song": "Wilson",
+      "slug": "wilson",
+      "gap": 6,
+      "jamchart": false,
+      "prev_date": "2026-10-04",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 308,
+      "recent_plays": 42,
+      "gap_median": 7.0,
+      "gap_mean": 7.785714285714286,
+      "gap_low": 3.995206524672426,
+      "gap_high": 11.63792396222999,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-01T06:06:50+00:00",
+  "count_since": "2027-01-01T06:12:00+00:00",
   "encored": true,
   "provisional": true
 }
