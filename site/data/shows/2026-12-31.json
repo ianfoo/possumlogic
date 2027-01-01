@@ -27,9 +27,28 @@
       "gap_high": 22.957115399151665,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 1",
+      "song": "Back on the Train",
+      "slug": "back-on-the-train",
+      "gap": 7,
+      "jamchart": false,
+      "prev_date": "2026-10-03",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 174,
+      "recent_plays": 63,
+      "gap_median": 4,
+      "gap_mean": 5.0,
+      "gap_low": 1.5733266804931354,
+      "gap_high": 8.690251574274905,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-01T01:02:08+00:00",
+  "count_since": "2027-01-01T01:17:40+00:00",
   "encored": false,
   "provisional": true
 }
