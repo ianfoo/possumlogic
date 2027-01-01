@@ -234,6 +234,6 @@
   {"date": "2026-07-11", "venue": "Ruoff Music Center", "city": "Noblesville", "state": "IN", "gap": 11, "set": "1", "jamchart": true, "jam": "> from \u201cPYITE\u201d. The jam starts out slow, like something you\u2019d hear at a jazz club in another time. Page provides an excellent, cool background which allows Trey and Mike to interplay. Around 10:40, Trey takes the jam to an ethereal place, where it eventually fizzles -> \u201cTimber\u201d.", "note": "Unfinished.", "out": "->", "prev": "Punch You in the Eye", "in": ">", "next": "Timber (Jerry the Mule)", "nb": 1},
   {"date": "2026-07-27", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 10, "set": "1", "prev": "Scent of a Mule", "next": "Halley's Comet", "nb": 1},
   {"date": "2026-10-11", "venue": "Orion Amphitheater", "city": "Huntsville", "state": "AL", "gap": 12, "set": "1", "jamchart": true, "jam": "Trey locks onto a repetitive riff giving the jam an intentionally stilted feel which is then compounded by increased dissonance and tension until it powers up to a more forceful conclusion.", "prev": "Maze", "next": "Sand", "nb": 1},
-  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 2, "set": "1", "prev": "Back on the Train", "next": "NICU", "nb": 1}
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 2, "set": "1", "nb": 1, "prev": "Back on the Train", "next": "NICU"}
  ]
 }

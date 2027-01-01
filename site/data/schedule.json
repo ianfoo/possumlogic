@@ -1,22 +1,6 @@
 {
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "shows": [
-  {
-   "date": "2026-12-30",
-   "venue": "Madison Square Garden",
-   "city": "New York",
-   "state": "NY",
-   "country": "USA",
-   "tz": "America/New_York"
-  },
-  {
-   "date": "2026-12-31",
-   "venue": "Madison Square Garden",
-   "city": "New York",
-   "state": "NY",
-   "country": "USA",
-   "tz": "America/New_York"
-  },
   {
    "date": "2027-01-01",
    "venue": "Madison Square Garden",
