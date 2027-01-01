@@ -65,9 +65,28 @@
       "gap_high": 9.329434284800847,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 1",
+      "song": "NICU",
+      "slug": "nicu",
+      "gap": 15,
+      "jamchart": false,
+      "prev_date": "2026-07-27",
+      "prev_venue": "Madison Square Garden",
+      "prev_place": "New York, NY",
+      "out": "",
+      "plays": 163,
+      "recent_plays": 31,
+      "gap_median": 9,
+      "gap_mean": 10.870967741935484,
+      "gap_low": 4.159110796309524,
+      "gap_high": 18.012634113437063,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-01T01:27:58+00:00",
+  "count_since": "2027-01-01T01:43:22+00:00",
   "encored": false,
   "provisional": true
 }
