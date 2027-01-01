@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-31",
+  "venue": "Madison Square Garden, New York, NY",
+  "venue_name": "Madison Square Garden",
+  "city": "New York",
+  "state": "NY",
+  "artist": "Phish",
+  "tour": "2026/2027 NYE Run",
+  "notes": "",
+  "permalink": "https://phish.net/setlists/phish-december-31-2026-madison-square-garden-new-york-ny-usa.html",
+  "songs": [
+    {
+      "set": "SET 1",
+      "song": "Punch You in the Eye",
+      "slug": "punch-you-in-the-eye",
+      "gap": 3,
+      "jamchart": false,
+      "prev_date": "2026-10-09",
+      "prev_venue": "VyStar Veterans Memorial Arena",
+      "prev_place": "Jacksonville, FL",
+      "out": "",
+      "plays": 175,
+      "recent_plays": 25,
+      "gap_median": 12,
+      "gap_mean": 14.68,
+      "gap_low": 6.269138128496087,
+      "gap_high": 22.957115399151665,
+      "gap_away": null,
+      "verdict": "premature"
+    }
+  ],
+  "count_since": "2027-01-01T01:02:08+00:00",
+  "encored": false,
+  "provisional": true
+}
