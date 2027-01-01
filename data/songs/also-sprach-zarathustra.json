@@ -308,7 +308,8 @@
   {"date": "2026-04-16", "venue": "Sphere", "city": "Las Vegas", "state": "NV", "gap": 0, "set": "2", "prev": "You Enjoy Myself", "in": ">", "xnext": "Space Oddity", "nb": 1},
   {"date": "2026-07-12", "venue": "Ruoff Music Center", "city": "Noblesville", "state": "IN", "gap": 12, "set": "2", "out": ">", "prev": "Cream", "in": ">", "next": "More", "nb": 1},
   {"date": "2026-07-21", "venue": "Empower Federal Credit Union Amphitheater at Lakeview", "city": "Syracuse", "state": "NY", "gap": 5, "set": "2", "out": ">", "prev": "Light", "in": ">", "next": "Blaze On", "nb": 1},
-  {"date": "2026-07-24", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 1, "set": "2", "out": ">", "next": "Chalk Dust Torture", "xprev": "La Grange", "nb": 1},
-  {"date": "2026-10-06", "venue": "Allianz Amphitheater at Riverfront", "city": "Richmond", "state": "VA", "gap": 11, "set": "2", "out": ">", "nb": 1, "prev": "Possum", "in": ">", "next": "Suzy Greenberg"}
+  {"date": "2026-07-24", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 1, "set": "2", "jamchart": true, "jam": "It\u2019s 1993 again, as the second set opens with 2001, which it did 19 times during that fabled year, and at more than half the shows after its debut\u2026but you won\u2019t hear any versions like this when you go back to your old tapes. There\u2019s a playful spirit all the way through, with the band exploring the groove thoughtfully. The bridge between the two passes at the main theme (6:15-) stands out, especially as Trey\u2019s lead moves it away from its funky feel just a touch around 8:15-10:10", "out": ">", "next": "Chalk Dust Torture", "xprev": "La Grange", "nb": 1},
+  {"date": "2026-10-06", "venue": "Allianz Amphitheater at Riverfront", "city": "Richmond", "state": "VA", "gap": 11, "set": "2", "out": ">", "prev": "Possum", "in": ">", "next": "Suzy Greenberg", "nb": 1},
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 5, "set": "e", "xprev": "Julius"}
  ]
 }
