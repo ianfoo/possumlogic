@@ -207,6 +207,6 @@
   {"date": "2026-07-31", "venue": "Fenway Park", "city": "Boston", "state": "MA", "gap": 6, "set": "1", "prev": "Everything's Right", "in": "->", "next": "Free", "nb": 1},
   {"date": "2026-09-05", "venue": "Dick's Sporting Goods Park", "city": "Commerce City", "state": "CO", "gap": 2, "set": "1", "prev": "The Moma Dance", "in": ">", "next": "Free", "nb": 1},
   {"date": "2026-10-03", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 2, "set": "1", "prev": "Everything's Right", "next": "Stash", "nb": 1},
-  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 7, "set": "1", "prev": "Punch You in the Eye", "in": ">"}
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 7, "set": "1", "prev": "Punch You in the Eye", "in": ">", "next": "Theme from the Bottom"}
  ]
 }
