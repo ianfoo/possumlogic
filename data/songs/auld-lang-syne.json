@@ -58,6 +58,6 @@
   {"date": "2023-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 48, "set": "3", "out": ">", "prev": "Fly Famous Mockingbird", "in": ">", "next": "Split Open and Melt", "nb": 1},
   {"date": "2024-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 40, "set": "3", "out": ">", "prev": "Pillow Jets", "in": ">", "next": "What's Going Through Your Mind", "nb": 1},
   {"date": "2025-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 46, "set": "3", "out": ">", "prev": "Also Sprach Zarathustra", "in": ">", "next": "Tweezer", "nb": 1},
-  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 43, "set": "3", "prev": "Drift While You're Sleeping", "in": ">", "next": "You Enjoy Myself"}
+  {"date": "2026-12-31", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 43, "set": "3", "prev": "Drift While You're Sleeping", "in": ">", "next": "You Enjoy Myself", "nb": 1}
  ]
 }
