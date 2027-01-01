@@ -217,9 +217,28 @@
       "gap_high": 39.144010901663805,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 2",
+      "song": "Mercury",
+      "slug": "mercury",
+      "gap": 8,
+      "jamchart": false,
+      "prev_date": "2026-10-02",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 49,
+      "recent_plays": 41,
+      "gap_median": 7,
+      "gap_mean": 8.073170731707316,
+      "gap_low": 2.5257451752481455,
+      "gap_high": 14.34640607059571,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-01T03:31:20+00:00",
+  "count_since": "2027-01-01T03:36:30+00:00",
   "encored": false,
   "provisional": true
 }
