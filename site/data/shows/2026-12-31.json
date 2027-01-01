@@ -144,20 +144,20 @@
     },
     {
       "set": "SET 1",
-      "song": "Free",
-      "slug": "free",
+      "song": "Possum",
+      "slug": "possum",
       "gap": 2,
       "jamchart": false,
       "prev_date": "2026-10-11",
       "prev_venue": "Orion Amphitheater",
       "prev_place": "Huntsville, AL",
       "out": "",
-      "plays": 246,
-      "recent_plays": 77,
+      "plays": 586,
+      "recent_plays": 71,
       "gap_median": 4,
-      "gap_mean": 3.8701298701298703,
-      "gap_low": 1.6948588767031851,
-      "gap_high": 6.195253961274459,
+      "gap_mean": 4.28169014084507,
+      "gap_low": 1.6846417802199474,
+      "gap_high": 7.145488059425373,
       "gap_away": null,
       "verdict": "expected"
     },
@@ -277,6 +277,25 @@
     },
     {
       "set": "SET 3",
+      "song": "Free",
+      "slug": "free",
+      "gap": 2,
+      "jamchart": false,
+      "prev_date": "2026-10-11",
+      "prev_venue": "Orion Amphitheater",
+      "prev_place": "Huntsville, AL",
+      "out": "",
+      "plays": 246,
+      "recent_plays": 77,
+      "gap_median": 4,
+      "gap_mean": 3.8701298701298703,
+      "gap_low": 1.6948588767031851,
+      "gap_high": 6.195253961274459,
+      "gap_away": null,
+      "verdict": "expected"
+    },
+    {
+      "set": "SET 3",
       "song": "Drift While You're Sleeping",
       "slug": "drift-while-youre-sleeping",
       "gap": 2,
@@ -390,7 +409,7 @@
       "verdict": "premature"
     }
   ],
-  "count_since": "2027-01-01T05:51:19+00:00",
+  "count_since": "2027-01-01T05:56:29+00:00",
   "encored": false,
   "provisional": true
 }
