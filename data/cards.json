@@ -725,10 +725,11 @@
  "2026-10-11": "deb6af0290c5b727",
  "2026-10-12": "3cbf584ec62c6821",
  "2026-12-30": "e70d0b81a872b483",
+ "2026-12-31": "a8dc1c850177b2de",
  "due": "b07e14e03e45cb6a",
- "faq": "eebebdfbc5c767f9",
- "index": "547fe19f89f799aa",
- "method": "876245e801010380",
+ "faq": "98239c8ed96615e9",
+ "index": "7e29e961a1547221",
+ "method": "c7e97905f474c218",
  "not-a-show": "c06ba1111fb9e63c",
  "out-of-rotation": "cf1aba91f81a48f2",
  "song-1999": "34dfc6a8caea0b5f",
@@ -1323,6 +1324,6 @@
  "song-your-pet-cat": "4cc9b3b145f7a868",
  "song-ziggy-stardust": "5e0c4d1c946d1fcb",
  "songs": "4f94603df3a1aa34",
- "venues": "7e19ef19d00758df",
+ "venues": "ff91227f822857ae",
  "years": "1cca7a9a2ce0acd1"
 }
