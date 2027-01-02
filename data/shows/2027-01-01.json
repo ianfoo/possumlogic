@@ -164,9 +164,28 @@
       "gap_high": 6.517166849363777,
       "gap_away": null,
       "verdict": "overdue"
+    },
+    {
+      "set": "SET 2",
+      "song": "Light",
+      "slug": "light",
+      "gap": 5,
+      "jamchart": false,
+      "prev_date": "2026-10-06",
+      "prev_venue": "Allianz Amphitheater at Riverfront",
+      "prev_place": "Richmond, VA",
+      "out": "",
+      "plays": 141,
+      "recent_plays": 58,
+      "gap_median": 5.0,
+      "gap_mean": 5.379310344827586,
+      "gap_low": 1.9429382880077513,
+      "gap_high": 9.02732112643672,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-02T02:48:57+00:00",
+  "count_since": "2027-01-02T03:24:53+00:00",
   "encored": false,
   "provisional": true
 }
