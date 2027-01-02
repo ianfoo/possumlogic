@@ -515,6 +515,6 @@
   {"date": "2026-04-23", "venue": "Sphere", "city": "Las Vegas", "state": "NV", "gap": 8, "set": "2", "out": ">", "prev": "Backwards Down the Number Line", "next": "Possum", "nb": 1},
   {"date": "2026-07-08", "venue": "Kohl Center", "city": "Madison", "state": "WI", "gap": 6, "set": "1", "prev": "Julius", "xnext": "Kill Devil Falls", "nb": 1},
   {"date": "2026-07-25", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 11, "set": "2", "jamchart": true, "jam": "The first \"Cavern\" with a jam based on the song's outro is performed in between slices of \"Tweezer\" from the 94 show at MSG, perhaps in a nod to other noteworthy 1994 versions from 7/13 and 11/14. At 7:00 the jam modulates and builds to a feel-good peak, then flips right back -> \"Tweezer\".", "out": "->", "prev": "Tweezer", "in": ">", "next": "Tweezer", "nb": 1},
-  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 16, "set": "e", "xprev": "Slave to the Traffic Light"}
+  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 16, "set": "e", "xprev": "Slave to the Traffic Light", "next": "David Bowie"}
  ]
 }
