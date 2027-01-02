@@ -153,6 +153,6 @@
   {"date": "2019-12-08", "venue": "North Charleston Coliseum", "city": "North Charleston", "state": "SC", "gap": 269, "set": "1", "out": ">", "prev": "Everything is Hollow", "next": "Mound", "nb": 1},
   {"date": "2021-08-08", "venue": "Ruoff Music Center", "city": "Noblesville", "state": "IN", "gap": 16, "set": "1", "out": ">", "prev": "Sigma Oasis", "next": "Mike's Song", "nb": 1},
   {"date": "2022-07-26", "venue": "Northwell Health at Jones Beach Theater", "city": "Wantagh", "state": "NY", "gap": 51, "set": "1", "out": ">", "next": "Say It To Me S.A.N.T.O.S.", "first": 1, "nb": 1},
-  {"date": "2026-10-07", "venue": "Allianz Amphitheater at Riverfront", "city": "Richmond", "state": "VA", "gap": 196, "set": "1", "prev": "Gumbo"}
+  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 201, "set": "1", "out": ">", "first": 1, "next": "Axilla"}
  ]
 }
