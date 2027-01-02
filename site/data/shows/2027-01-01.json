@@ -6,7 +6,7 @@
   "state": "NY",
   "artist": "Phish",
   "tour": "2026/2027 NYE Run",
-  "notes": "Runaway Jim, Gumbo, and Sample in a Jar were unfinished. Oblivion featured Trey on mini drum kit and Fish on Marimba Lumina. For the encore, Trey sported a blue Wayne Gretzky Rangers '99' jersey.",
+  "notes": "Runaway Jim, Gumbo, and Sample in a Jar were unfinished. Oblivion featured Trey on mini drum kit and Fish on Marimba Lumina. For the encore, Trey sported a Wayne Gretzky Rangers '99' jersey.",
   "permalink": "https://phish.net/setlists/phish-january-01-2027-madison-square-garden-new-york-ny-usa.html",
   "songs": [
     {
@@ -278,9 +278,28 @@
       "gap_high": 13.318940937635869,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "ENCORE",
+      "song": "Loving Cup",
+      "slug": "loving-cup",
+      "gap": 4,
+      "jamchart": false,
+      "prev_date": "2026-10-07",
+      "prev_venue": "Allianz Amphitheater at Riverfront",
+      "prev_place": "Richmond, VA",
+      "out": "",
+      "plays": 158,
+      "recent_plays": 29,
+      "gap_median": 11,
+      "gap_mean": 11.758620689655173,
+      "gap_low": 5.748288799090792,
+      "gap_high": 18.115508906162148,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2027-01-02T04:21:29+00:00",
+  "count_since": "2027-01-02T04:31:49+00:00",
   "encored": true,
   "provisional": true
 }
