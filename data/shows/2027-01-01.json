@@ -88,9 +88,28 @@
       "gap_high": 15.266017579265164,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 1",
+      "song": "Maze",
+      "slug": "maze",
+      "gap": 2,
+      "jamchart": false,
+      "prev_date": "2026-10-11",
+      "prev_venue": "Orion Amphitheater",
+      "prev_place": "Huntsville, AL",
+      "out": "",
+      "plays": 351,
+      "recent_plays": 48,
+      "gap_median": 6.0,
+      "gap_mean": 6.875,
+      "gap_low": 3.541694365316501,
+      "gap_high": 10.40421740553719,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2027-01-02T01:42:08+00:00",
+  "count_since": "2027-01-02T01:52:26+00:00",
   "encored": false,
   "provisional": true
 }
