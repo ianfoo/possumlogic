@@ -145,9 +145,28 @@
       "gap_high": 19.73698282608268,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 2",
+      "song": "Oblivion",
+      "slug": "oblivion",
+      "gap": 8,
+      "jamchart": false,
+      "prev_date": "2026-10-02",
+      "prev_venue": "Jim Whelan Boardwalk Hall",
+      "prev_place": "Atlantic City, NJ",
+      "out": "",
+      "plays": 31,
+      "recent_plays": 30,
+      "gap_median": 4,
+      "gap_mean": 4.482758620689655,
+      "gap_low": 2.555882768964993,
+      "gap_high": 6.517166849363777,
+      "gap_away": null,
+      "verdict": "overdue"
     }
   ],
-  "count_since": "2027-01-02T02:13:02+00:00",
+  "count_since": "2027-01-02T02:48:57+00:00",
   "encored": false,
   "provisional": true
 }
