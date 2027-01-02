@@ -69,9 +69,28 @@
       "gap_high": 14.072588680154714,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 1",
+      "song": "Roggae",
+      "slug": "roggae",
+      "gap": 4,
+      "jamchart": false,
+      "prev_date": "2026-10-07",
+      "prev_venue": "Allianz Amphitheater at Riverfront",
+      "prev_place": "Richmond, VA",
+      "out": "",
+      "plays": 121,
+      "recent_plays": 38,
+      "gap_median": 7.5,
+      "gap_mean": 8.81578947368421,
+      "gap_low": 2.959807662420771,
+      "gap_high": 15.266017579265164,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-02T01:11:11+00:00",
+  "count_since": "2027-01-02T01:42:08+00:00",
   "encored": false,
   "provisional": true
 }
