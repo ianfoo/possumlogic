@@ -126,9 +126,28 @@
       "gap_high": 19.20361182325555,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 1",
+      "song": "Sample in a Jar",
+      "slug": "sample-in-a-jar",
+      "gap": 16,
+      "jamchart": false,
+      "prev_date": "2026-07-25",
+      "prev_venue": "Madison Square Garden",
+      "prev_place": "New York, NY",
+      "out": "",
+      "plays": 316,
+      "recent_plays": 29,
+      "gap_median": 10,
+      "gap_mean": 11.689655172413794,
+      "gap_low": 4.346269854596387,
+      "gap_high": 19.73698282608268,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-02T02:02:44+00:00",
+  "count_since": "2027-01-02T02:13:02+00:00",
   "encored": false,
   "provisional": true
 }
