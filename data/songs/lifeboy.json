@@ -95,6 +95,6 @@
   {"date": "2026-04-16", "venue": "Sphere", "city": "Las Vegas", "state": "NV", "gap": 39, "set": "2", "prev": "Gotta Jibboo", "next": "You Enjoy Myself", "nb": 1},
   {"date": "2026-07-18", "venue": "Merriweather Post Pavilion", "city": "Columbia", "state": "MD", "gap": 16, "set": "2", "prev": "Ether Edge", "in": ">", "next": "Boogie On Reggae Woman", "nb": 1},
   {"date": "2026-07-25", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 4, "set": "2", "prev": "Tweezer", "in": "->", "next": "Julius", "nb": 1},
-  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 16, "set": "2", "prev": "Light", "in": ">", "next": "Crosseyed and Painless"}
+  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 16, "set": "2", "prev": "Light", "in": ">", "next": "Crosseyed and Painless", "nb": 1}
  ]
 }

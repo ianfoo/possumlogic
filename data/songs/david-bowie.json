@@ -512,6 +512,6 @@
   {"date": "2026-07-14", "venue": "Enmarket Arena", "city": "Savannah", "state": "GA", "gap": 6, "set": "1", "next": "Gumbo", "first": 1, "nb": 1},
   {"date": "2026-07-22", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 5, "set": "1", "times": 2, "out": "->", "prev": "Possum", "in": ">", "next": "The Vibration of Life", "nb": 1},
   {"date": "2026-10-04", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 11, "set": "1", "next": "The Moma Dance", "first": 1, "nb": 1},
-  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 6, "set": "e", "prev": "Cavern", "in": ">", "next": "Loving Cup"}
+  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 6, "set": "e", "prev": "Cavern", "in": ">", "next": "Loving Cup", "nb": 1}
  ]
 }

@@ -331,6 +331,6 @@
   {"date": "2026-07-24", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 11, "set": "2", "prev": "Sparks", "in": ">", "next": "The Wedge", "nb": 1},
   {"date": "2026-10-02", "venue": "Jim Whelan Boardwalk Hall", "city": "Atlantic City", "state": "NJ", "gap": 8, "set": "1", "prev": "A Wave of Hope", "next": "Pillow Jets", "nb": 1},
   {"date": "2026-10-11", "venue": "Orion Amphitheater", "city": "Huntsville", "state": "AL", "gap": 5, "set": "e", "prev": "About to Run", "last": 1, "nb": 1},
-  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 2, "set": "2", "prev": "Crosseyed and Painless", "in": ">", "xnext": "Cavern"}
+  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 2, "set": "2", "prev": "Crosseyed and Painless", "in": ">", "xnext": "Cavern", "nb": 1}
  ]
 }
