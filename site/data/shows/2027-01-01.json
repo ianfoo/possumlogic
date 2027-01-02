@@ -183,9 +183,28 @@
       "gap_high": 9.02732112643672,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 2",
+      "song": "Lifeboy",
+      "slug": "lifeboy",
+      "gap": 16,
+      "jamchart": false,
+      "prev_date": "2026-07-25",
+      "prev_venue": "Madison Square Garden",
+      "prev_place": "New York, NY",
+      "out": "",
+      "plays": 66,
+      "recent_plays": 12,
+      "gap_median": 24.0,
+      "gap_mean": 29.5,
+      "gap_low": 8.986657530594545,
+      "gap_high": 53.21593289981856,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-02T03:24:53+00:00",
+  "count_since": "2027-01-02T03:40:17+00:00",
   "encored": false,
   "provisional": true
 }
