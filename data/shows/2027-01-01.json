@@ -221,9 +221,28 @@
       "gap_high": 16.173393550073072,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 2",
+      "song": "Slave to the Traffic Light",
+      "slug": "slave-to-the-traffic-light",
+      "gap": 2,
+      "jamchart": false,
+      "prev_date": "2026-10-11",
+      "prev_venue": "Orion Amphitheater",
+      "prev_place": "Huntsville, AL",
+      "out": "",
+      "plays": 302,
+      "recent_plays": 69,
+      "gap_median": 4,
+      "gap_mean": 4.391304347826087,
+      "gap_low": 1.903247370519101,
+      "gap_high": 7.00317831875612,
+      "gap_away": null,
+      "verdict": "expected"
     }
   ],
-  "count_since": "2027-01-02T03:45:28+00:00",
+  "count_since": "2027-01-02T04:00:54+00:00",
   "encored": false,
   "provisional": true
 }
