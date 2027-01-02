@@ -202,9 +202,28 @@
       "gap_high": 53.21593289981856,
       "gap_away": null,
       "verdict": "expected"
+    },
+    {
+      "set": "SET 2",
+      "song": "Crosseyed and Painless",
+      "slug": "crosseyed-and-painless",
+      "gap": 3,
+      "jamchart": false,
+      "prev_date": "2026-10-09",
+      "prev_venue": "VyStar Veterans Memorial Arena",
+      "prev_place": "Jacksonville, FL",
+      "out": "",
+      "plays": 75,
+      "recent_plays": 34,
+      "gap_median": 8.0,
+      "gap_mean": 10.323529411764707,
+      "gap_low": 4.714672712766534,
+      "gap_high": 16.173393550073072,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2027-01-02T03:40:17+00:00",
+  "count_since": "2027-01-02T03:45:28+00:00",
   "encored": false,
   "provisional": true
 }
