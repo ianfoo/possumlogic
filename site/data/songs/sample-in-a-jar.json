@@ -347,6 +347,6 @@
   {"date": "2026-05-01", "venue": "Sphere", "city": "Las Vegas", "state": "NV", "gap": 21, "set": "1", "next": "Boogie On Reggae Woman", "first": 1, "nb": 1},
   {"date": "2026-07-17", "venue": "Coastal Credit Union Music Park at Walnut Creek", "city": "Raleigh", "state": "NC", "gap": 8, "set": "1", "jamchart": true, "jam": "As the band quickly breaks free from the traditional solo section, the music coalesces around a breezy, upbeat, focused groove. The music spreads out and gets more soupy and moodier in tone, as Page\u2019s synths seep into the cracks and Trey low-octave wah musings layer atop a highly conversational volley between Mike and Fish. The mood then turns brighter yet again, returning to a similarly grooving vibe to the jam\u2019s beginning, then > \u201cDestiny Unbound\u201d.", "out": ">", "prev": "Mercury", "in": ">", "next": "Destiny Unbound", "nb": 1},
   {"date": "2026-07-25", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 5, "set": "2", "out": ">", "prev": "Tweezer", "in": ">", "next": "Tweezer", "nb": 1},
-  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 16, "set": "1", "prev": "Gumbo", "in": "->", "xnext": "Oblivion"}
+  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 16, "set": "1", "prev": "Gumbo", "in": "->", "xnext": "Oblivion", "nb": 1}
  ]
 }

@@ -144,6 +144,6 @@
   {"date": "2024-08-11", "venue": "Bethel Woods Center for the Arts", "city": "Bethel", "state": "NY", "gap": 36, "set": "1", "out": ">", "prev": "Limb By Limb", "next": "Sigma Oasis", "nb": 1},
   {"date": "2024-08-18", "venue": "The Woodlands", "city": "Dover", "state": "DE", "gap": 3, "set": "1", "out": "->", "prev": "Party Time", "next": "Maze", "nb": 1},
   {"date": "2026-07-22", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 82, "set": "1", "prev": "Foam", "next": "Stash", "nb": 1},
-  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 18, "set": "1", "out": ">", "prev": "The Curtain", "in": ">", "next": "Runaway Jim"}
+  {"date": "2027-01-01", "venue": "Madison Square Garden", "city": "New York", "state": "NY", "gap": 18, "set": "1", "out": ">", "prev": "The Curtain", "in": ">", "next": "Runaway Jim", "nb": 1}
  ]
 }
