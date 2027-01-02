@@ -107,9 +107,28 @@
       "gap_high": 10.40421740553719,
       "gap_away": null,
       "verdict": "premature"
+    },
+    {
+      "set": "SET 1",
+      "song": "Gumbo",
+      "slug": "gumbo",
+      "gap": 4,
+      "jamchart": false,
+      "prev_date": "2026-10-07",
+      "prev_venue": "Allianz Amphitheater at Riverfront",
+      "prev_place": "Richmond, VA",
+      "out": "",
+      "plays": 131,
+      "recent_plays": 30,
+      "gap_median": 10.0,
+      "gap_mean": 11.366666666666667,
+      "gap_low": 4.301886878796558,
+      "gap_high": 19.20361182325555,
+      "gap_away": null,
+      "verdict": "premature"
     }
   ],
-  "count_since": "2027-01-02T01:52:26+00:00",
+  "count_since": "2027-01-02T02:02:44+00:00",
   "encored": false,
   "provisional": true
 }
